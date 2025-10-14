@@ -1,2 +1,2 @@
 * [Diagrama de arquitetura](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Diagrama-de-arquitetura)
-* [Tecnologias utilizadas ](url)
+* [Tecnologias utilizadas ](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Tecnologias-utilizadas)
