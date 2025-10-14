@@ -1,1 +1,1 @@
-# Welcome to the db-acustica-wiki wiki!
+# Welcome to the db-acustica wiki!
