@@ -80,7 +80,7 @@ graph LR
 | **Website** | Aplicação web utilizada para **visualização em tempo real e análise histórica** das medições coletadas. |
 
 
-## 🔄 4. Fluxo de Dados
+## 🔄 3. Fluxo de Dados
 
 1. **Coleta de dados (LabView)**  
    O LabView se comunica com os dispositivos de monitoramento, realizando leituras contínuas das medições.  
