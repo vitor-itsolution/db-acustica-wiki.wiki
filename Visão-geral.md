@@ -62,4 +62,3 @@ graph TB
         Site <--> |WebSocket| Backend
     end
 
-
