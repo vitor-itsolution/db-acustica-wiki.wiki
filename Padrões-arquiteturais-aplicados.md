@@ -1,1 +1,0 @@
-Padrões arquiteturais aplicados
