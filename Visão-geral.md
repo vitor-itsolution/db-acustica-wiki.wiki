@@ -17,48 +17,47 @@ graph TB
     %% =======================
     %% AMBIENTE 1: COMPUTADOR INDUSTRIAL
     %% =======================
-    subgraph Industrial[🏭 Ambiente Computador Industrial]
+    subgraph Industrial [Ambiente Computador Industrial]
         LV[Componente LabView]
         FileBin[(file.bin)]
         MsgBin[(mensagem.bin)]
-        PubApp[Aplicação C# - Publisher]
-        CfgSono[Aplicação C# - Config Sonômetro]
-        CfgVaisala[Aplicação Python - Config Vaisala]
+        PubApp[Aplicacao C# - Publisher]
+        CfgSono[Aplicacao C# - Config Sonometro]
+        CfgVaisala[Aplicacao Python - Config Vaisala]
 
         %% Fluxos de escrita
         LV -->|Escreve| FileBin
         LV -->|Escreve| MsgBin
 
-        %% Execuções
+        %% Execucoes
         LV -->|Executa| PubApp
         LV -->|Executa| CfgSono
         LV -->|Executa| CfgVaisala
 
         %% Leituras
-        PubApp -->|Lê| FileBin
-        PubApp -->|Lê| MsgBin
+        PubApp -->|Le| FileBin
+        PubApp -->|Le| MsgBin
     end
 
     %% =======================
     %% AMBIENTE 2: ON-PREMISES
     %% =======================
-    subgraph OnPrem[🏢 Ambiente dB - On-Premises]
-        Backend[Aplicação C# - Backend]
-        NanoMQ[(Aplicação NanoMQ - Broker MQTT)]
+    subgraph OnPrem [Ambiente dB - On-Premises]
+        Backend[Aplicacao C# - Backend]
+        NanoMQ[(Aplicacao NanoMQ - Broker MQTT)]
         DB[(Banco de Dados PostgreSQL)]
         Site[Website]
 
-        %% Comunicação entre Publisher e Backend
+        %% Comunicacao entre Publisher e Backend
         PubApp -->|HTTPS| Backend
 
         %% MQTT Publish/Subscribe
-        PubApp -->|Publica evento (MQTT)| NanoMQ
-        Backend -->|Escuta evento (MQTT)| NanoMQ
+        PubApp -->|Publica_evento_MQTT| NanoMQ
+        Backend -->|Escuta_evento_MQTT| NanoMQ
 
-        %% Conexão com Banco de Dados
+        %% Conexao com Banco de Dados
         Backend -->|JDBC| DB
 
-        %% Comunicação Website ↔ Backend
+        %% Comunicacao Website <-> Backend
         Site <--> |WebSocket| Backend
     end
-
