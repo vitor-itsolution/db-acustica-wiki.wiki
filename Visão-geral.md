@@ -60,4 +60,16 @@ graph LR
         %% Comunicacao Website <-> Backend
         Site <--> |WebSocket| Backend
     end
+```  
 
+3. ## 💡 Descrição dos componentes
+Labview
+mensagem.bin
+file.bin
+C# - Publisher
+C# - Config Sonometro
+Python - Config Vaisala
+C# - Backend
+NanoMQ - Broker MQTT
+SGBD PostgreSQL
+Website
