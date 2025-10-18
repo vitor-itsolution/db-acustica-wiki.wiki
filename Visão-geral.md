@@ -10,9 +10,24 @@ A solução de monitoramento de ruído proporciona a coleta ...(fazer junto com 
 3. Componentes
 
 
-graph TD
-    A[Aplicação Web] -->|JDBC| B[(Banco de Dados)]
-    A -->|REST API| C[Serviço Backend]
-    C -->|Mensageria| D[(Fila / Broker)]
-    C -->|Cache| E[(Redis)]
-    C -->|Logs| F[(Datadog / ELK)]
+graph LR
+    subgraph Frontend
+        UI[SPA Angular]
+    end
+
+    subgraph Backend
+        API[.NET API]
+        Service[Service Layer]
+    end
+
+    subgraph Infra
+        DB[(PostgreSQL)]
+        MQ[(RabbitMQ)]
+        Cache[(Redis)]
+    end
+
+    UI -->|HTTPS| API
+    API -->|TCP| Service
+    Service -->|PostgreSQL Protocol| DB
+    Service -->|AMQP| MQ
+    Service -->|TCP| Cache
