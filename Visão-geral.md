@@ -10,7 +10,11 @@ A solução de monitoramento de ruído proporciona a coleta ...(fazer junto com 
 3. Componentes
 
 
+## 🧱 Diagrama de Componentes — Exemplo
+
+```mermaid
 graph LR
+    %% Camadas do sistema
     subgraph Frontend
         UI[SPA Angular]
     end
@@ -20,12 +24,13 @@ graph LR
         Service[Service Layer]
     end
 
-    subgraph Infra
+    subgraph Infraestrutura
         DB[(PostgreSQL)]
         MQ[(RabbitMQ)]
         Cache[(Redis)]
     end
 
+    %% Conexões e protocolos
     UI -->|HTTPS| API
     API -->|TCP| Service
     Service -->|PostgreSQL Protocol| DB
