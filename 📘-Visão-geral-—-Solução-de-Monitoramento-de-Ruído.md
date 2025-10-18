@@ -82,23 +82,20 @@ graph LR
 
 ## 🔄 4. Fluxo de Dados
 
-1. **Aquisição de Dados (LabView)**  
-   O LabView se comunica com os dispositivos **Sonômetro** e **Vaisala**, realizando leituras contínuas das medições.  
+1. **Coleta de dados (LabView)**  
+   O LabView se comunica com os dispositivos de monitoramento, realizando leituras contínuas das medições.  
    Os valores capturados são gravados em dois arquivos binários:  
    - `file.bin` → contém metadados e caminhos de gravação.  
    - `mensagem.bin` → contém os valores de ruído (dB) e parâmetros técnicos.
 
-2. **Configuração dos Dispositivos**  
-   As aplicações **C# - Config Sonometro** e **Python - Config Vaisala** são executadas periodicamente pelo LabView para atualizar parâmetros dos sensores.  
-   A aplicação **C# - Config Sonometro** gera um arquivo **XML** com dados de calibração e medições, que o LabView consome.
 
-3. **Publicação de Dados (C# - Publisher)**  
+2. **Publicação de Dados (C# - Publisher)**  
    O Publisher monitora os arquivos binários gerados pelo LabView.  
    Ao detectar novas medições, ele realiza o **parse**, normaliza as informações e as envia para o **Backend**:  
    - via **HTTPS (REST)** — para persistência síncrona.  
    - via **MQTT (NanoMQ)** — para comunicação assíncrona e integração em tempo real.
 
-4. **Processamento e Armazenamento (Servidor On-Premises)**  
+3. **Processamento e Armazenamento (Servidor On-Premises)**  
    O **Backend** recebe as mensagens publicadas e grava os dados processados no **banco de dados PostgreSQL** através de uma conexão JDBC.  
    O **NanoMQ** atua como intermediário entre Publisher e Backend, assegurando **entrega garantida** e **resiliência a falhas**.
 
