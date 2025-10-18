@@ -22,7 +22,11 @@
 
 ## 4. Recomendações
 * [Lista de recomendações](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Recomenda%C3%A7%C3%B5es)
-* [GitFlow](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Recomenda%C3%A7%C3%B5es)
+* [GitFlow](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/GitFlow)
+* [CQRS](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/CQRS)
+* [Cloud native](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/CQRS)
+* [Fluxo de trabalho](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/CQRS)
+* [Padronizar integração](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/CQRS)
 
 ## 3. ⁠Operação e sustentação
 * [Instruções de deploy](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Instru%C3%A7%C3%B5es-de-deploy)
