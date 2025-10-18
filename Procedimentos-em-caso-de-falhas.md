@@ -1,1 +1,0 @@
-Procedimentos em caso de falhas
