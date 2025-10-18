@@ -21,7 +21,7 @@
 * [Web site](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Dependencias-externas)
 
 ## 4. Recomendações
-* [Web site](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Recomenda%C3%A7%C3%B5es)
+* [Lista de recomendações](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Recomenda%C3%A7%C3%B5es)
 * [GitFlow](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Recomenda%C3%A7%C3%B5es)
 
 ## 3. ⁠Operação e sustentação
