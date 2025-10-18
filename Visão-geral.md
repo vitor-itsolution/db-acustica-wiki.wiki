@@ -10,34 +10,6 @@ A solução de monitoramento de ruído proporciona a coleta ...(fazer junto com 
 3. Componentes
 
 
-## 🧱 Diagrama de Componentes — Exemplo
-
-```mermaid
-graph LR
-    %% Camadas do sistema
-    subgraph Frontend
-        UI[SPA Angular]
-    end
-
-    subgraph Backend
-        API[.NET API]
-        Service[Service Layer]
-    end
-
-    subgraph Infraestrutura
-        DB[(PostgreSQL)]
-        MQ[(RabbitMQ)]
-        Cache[(Redis)]
-    end
-
-    %% Conexões e protocolos
-    UI -->|HTTPS| API
-    API -->|TCP| Service
-    Service -->|PostgreSQL Protocol| DB
-    Service -->|AMQP| MQ
-    Service -->|TCP| Cache
-
-
 ## 🌐 Diagrama de Componentes — Ambientes Industrial e On-Premises
 
 ```mermaid
@@ -89,4 +61,5 @@ graph TB
         %% Comunicação Website ↔ Backend
         Site <--> |WebSocket| Backend
     end
+
 
