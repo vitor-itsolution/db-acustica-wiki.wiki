@@ -30,7 +30,6 @@ graph TB
         LV -->|Escreve| MsgBin
 
         %% Execucoes
-        LV -->|Executa| PubApp
         LV -->|Executa| CfgSono
         LV -->|Executa| CfgVaisala
 
