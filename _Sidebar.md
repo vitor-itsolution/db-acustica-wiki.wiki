@@ -1,5 +1,5 @@
 ## 1. Arquitetura
-* [Visão geral](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Diagrama-de-arquitetura)
+* [Visão geral](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Vis%C3%A3o-geral)
 
 ## 2. Componentes da arquitetura (Computador industrial)
 * [LabView](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Principais-fluxos-de-neg%C3%B3cio)
