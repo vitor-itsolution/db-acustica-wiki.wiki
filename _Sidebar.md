@@ -1,5 +1,5 @@
 ## 1. Arquitetura
-* [Visão geral](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Vis%C3%A3o-geral)
+* [Visão geral](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Vis%C3%A3o-geral-%E2%80%94-Solu%C3%A7%C3%A3o-de-Monitoramento-de-Ru%C3%ADdo)
 
 ## 2. Estação de monitoramento 
 * [Computador industrial](https://github.com/vitor-itsolution/db-acustica-wiki/wiki/Principais-fluxos-de-neg%C3%B3cio)
