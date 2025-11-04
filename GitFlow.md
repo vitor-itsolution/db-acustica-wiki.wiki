@@ -1,4 +1,4 @@
-# 🧭 Git Flow — Guia Completo (com Mermaid + ASCII)
+# 🧭 Git Flow
 
 O **Git Flow** é um modelo de ramificação que organiza o ciclo de vida do desenvolvimento de software, definindo papéis claros para cada tipo de branch. Ele favorece previsibilidade, versionamento e integração com CI/CD.
 
