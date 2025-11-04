@@ -111,3 +111,14 @@ git checkout develop && git merge --no-ff hotfix/fix-critico && git branch -d ho
 - Proteja `main`/`develop` com reviews e políticas.
 - Gere tag em `main` a cada release (`vX.Y.Z`).
 
+---
+
+## 📚 Referências Bibliográficas
+
+1. Driessen, Vincent. *A successful Git branching model*. Disponível em: [https://nvie.com/posts/a-successful-git-branching-model/](https://nvie.com/posts/a-successful-git-branching-model/).  
+2. Chacon, Scott; Straub, Ben. *Pro Git* (2ª edição). Apress, 2014. Disponível em: [https://git-scm.com/book/en/v2](https://git-scm.com/book/en/v2).  
+3. Atlassian. *Comparing Git Workflows: Git Flow, GitHub Flow, and Trunk-Based Development*. Atlassian Documentation, 2023. Disponível em: [https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).  
+4. Git SCM. *Git Branching — Branching Workflows*. Git Documentation. Disponível em: [https://git-scm.com/docs/git-branch](https://git-scm.com/docs/git-branch).  
+5. Microsoft Learn. *Adopt Git branching strategies in DevOps*. Microsoft, 2024. Disponível em: [https://learn.microsoft.com/en-us/devops/develop/git/branching-strategies](https://learn.microsoft.com/en-us/devops/develop/git/branching-strategies).  
+
+---
