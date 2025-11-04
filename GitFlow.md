@@ -169,8 +169,4 @@ git branch -d hotfix/fix-login
 - Automatize validações em PRs via **CI** (lint, testes, SAST).
 - Proteja `main` e `develop` com **branch protection** e **review obrigatório**.
 
----
 
-> ✍️ **Autor:** Vitor Coelho Rafael  
-> **Objetivo:** Material de apoio para reunião técnica — Git Flow  
-> **Formato:** Markdown técnico com Mermaid + ASCII
