@@ -111,4 +111,3 @@ git checkout develop && git merge --no-ff hotfix/fix-critico && git branch -d ho
 - Proteja `main`/`develop` com reviews e políticas.
 - Gere tag em `main` a cada release (`vX.Y.Z`).
 
-> Autor: **Vitor Coelho Rafael** — Material para reunião técnica (Git Flow)
